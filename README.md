@@ -1,4 +1,10 @@
 <div align="center">
+<details>
+<summary> </summary>
+<a href="https://forms.gle/r3bhqtSVaR9UfhVZ6">NOMINATE THE COOLEST EDGYLORDS MEMBER</a>
+</details>
+
+<div align="center">
 <img src="https://github.com/user-attachments/assets/164c10ed-6ec8-4655-a9d7-4a82bc86fdb4" width="600" />
   </div>
 
