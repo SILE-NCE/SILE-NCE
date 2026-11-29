@@ -3,7 +3,7 @@
 <summary> </summary>
 <br>
   <a href="https://forms.gle/r3bhqtSVaR9UfhVZ6">NOMINATE THE COOLEST EDGYLORDS MEMBER</a>
-<br> $${\color{#F6C504}VOTING}$$ 
+<br><br> $${\color{#F6C504}VOTING}$$ 
 $${\color{#86000B}LASTS}$$
 $${\color{#F6C504}TILL}$$
 $${\color{#86000B}6TH}$$
