@@ -1,15 +1,10 @@
 <div align="center">
-<details>
-<summary> </summary>
-<br>
   <a href="https://forms.gle/r3bhqtSVaR9UfhVZ6">NOMINATE THE COOLEST EDGYLORDS MEMBER</a>
 <br><br> $${\color{#F6C504}VOTING}$$ 
 $${\color{#86000B}LASTS}$$
 $${\color{#F6C504}TILL}$$
 $${\color{#86000B}6TH}$$
 $${\color{#F6C504}DECEMBER}$$
-
-</details>
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/164c10ed-6ec8-4655-a9d7-4a82bc86fdb4" width="600" />
