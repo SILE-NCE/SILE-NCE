@@ -1,4 +1,8 @@
 <div align="center">
+$${\color{#f6c504}iwvec}$$
+</div>
+
+<div align="center">
 <img src="https://github.com/user-attachments/assets/164c10ed-6ec8-4655-a9d7-4a82bc86fdb4" width="600" />
   </div>
 
