@@ -1,5 +1,5 @@
 <div align="center">
-$${\color{#f6c504}iwvec at all times because of a recent event}$$
+$${\color{#f6c504}iwvec all time because of a recent event that happend which caused my mental health to get worse}$$
 </div>
 
 <div align="center">
